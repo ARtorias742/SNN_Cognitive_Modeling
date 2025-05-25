@@ -1,0 +1,26 @@
+# Simulation parameters
+simulation:
+  duration: 1000  # ms
+  dt: 0.1        # ms
+  seed: 42
+
+network:
+  n_excitatory: 800
+  n_inhibitory: 200
+  connection_prob: 0.1
+
+neuron:
+  tau: 20        # ms, membrane time constant
+  v_rest: -70    # mV, resting potential
+  v_threshold: -55  # mV, threshold potential
+  v_reset: -65   # mV, reset potential
+  refractory: 2  # ms
+
+synapse:
+  w_exc: 0.1     # excitatory weight
+  w_inh: -0.5    # inhibitory weight
+  delay: 1.5     # ms, synaptic delay
+
+input:
+  stim_rate1: 20  # Hz, stimulus 1 firing rate
+  stim_rate2: 25  # Hz, stimulus 2 firing rate
